@@ -1,0 +1,7 @@
+tensorflow>=2.18
+numpy<2.5
+llama-index-core>=0.14,<0.15
+llama-index-retrievers-bm25
+llama-index-llms-azure-openai
+PyStemmer
+pytest
